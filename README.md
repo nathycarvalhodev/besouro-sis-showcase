@@ -29,6 +29,8 @@
 
 ---
 
+<a id="como-ler"></a>
+
 ## 📖 Como ler este manual
 
 Eu escrevi este README como um manual de verdade, não como uma vitrine rápida.
@@ -36,6 +38,8 @@ Se você tem pouco tempo, leia só a primeira parte e clique na demonstração.
 Se você quer entender o sistema inteiro, siga a ordem das seções.
 Eu explico o que é, para quem é, qual problema resolve e como cada área funciona.
 Também mostro os fluxos mais importantes passo a passo, do jeito que a pessoa usa.
+No meio do caminho, tem uma galeria de telas com legenda, para ver antes de testar.
+Depois dos fluxos, conto os resultados e o impacto, sem inventar número nenhum.
 No final, conto a stack, a arquitetura e o meu papel no projeto, sem enfeite.
 
 | Se você é... | Comece por aqui |
@@ -47,6 +51,31 @@ No final, conto a stack, a arquitetura e o meu papel no projeto, sem enfeite.
 | Pessoa desenvolvedora | Stack, arquitetura e como testar |
 
 ---
+
+<a id="sumario"></a>
+
+## 📑 Sumário
+
+1. [Como ler este manual](#como-ler)
+2. [O que é o Besouro SIS](#o-que-e)
+3. [Mapa das áreas por perfil](#mapa-das-areas)
+4. [Galeria de telas](#galeria-de-telas)
+5. [Área educacional em detalhe](#area-educacional)
+6. [Área empresarial em detalhe](#area-empresarial)
+7. [Área do facilitador em detalhe](#area-do-facilitador)
+8. [Área de RH em detalhe](#area-de-rh)
+9. [Páginas públicas em detalhe](#paginas-publicas)
+10. [Tickets, manual e videoaulas](#tickets-manual-videoaulas)
+11. [Fluxos passo a passo](#fluxos)
+12. [Resultados e impacto](#resultados-e-impacto)
+13. [Stack que eu usei](#stack)
+14. [Meu papel no projeto](#meu-papel)
+15. [Como testar](#como-testar)
+16. [Observações honestas](#observacoes)
+
+---
+
+<a id="o-que-e"></a>
 
 ## 🌱 O que é o Besouro SIS
 
@@ -106,6 +135,8 @@ E a prestação de contas deixa de ser um susto no fim do projeto.
 
 ---
 
+<a id="mapa-das-areas"></a>
+
 ## 🗺️ Mapa das áreas por perfil
 
 O sistema tem 48 páginas, organizadas em módulos com menu próprio.
@@ -133,6 +164,56 @@ E existe a página de sem permissão, que explica com calma quando algo é bloqu
 Nada de tela de erro seca jogando a pessoa para fora sem explicação.
 
 ---
+
+<a id="galeria-de-telas"></a>
+
+## 🖼️ Galeria de telas
+
+Antes de entrar no detalhe de cada área, vale ver o sistema com os próprios olhos.
+As imagens abaixo são da demonstração pública, com dados de exemplo.
+Nenhum nome, documento ou contato real aparece em nenhuma delas.
+Repare como cada módulo tem cor e menu próprios.
+Isso ajuda a pessoa a saber onde está sem precisar pensar muito.
+A ordem das figuras segue a ordem de uso: chegar, enxergar, organizar e cuidar de gente.
+
+### Figura 1: a porta de entrada
+
+![Tela inicial do Besouro SIS, com boas-vindas e botão para acessar o sistema](inicio.png)
+
+*A tela inicial apresenta o sistema e convida a entrar. É a primeira impressão de quem chega, então ela é direta: uma frase sobre o propósito e um botão claro para acessar.*
+
+### Figura 2: o painel educacional
+
+![Dashboard educacional do Besouro SIS, com cartões de indicadores e turmas recentes](print.png)
+
+*O dashboard educacional resume o dia da coordenação em cartões: turmas, projetos, matrículas e certificação. Logo abaixo, as turmas recentes mostram onde a operação está acontecendo agora. É a mesma imagem que abre este manual, aqui com a explicação do que olhar.*
+
+### Figura 3: as turmas em cartões
+
+![Tela de gestão de turmas do Besouro SIS, com busca, filtros e cartões de turmas de exemplo](turmas.png)
+
+*Na gestão de turmas, cada turma vira um cartão com projeto, data, local e status. A busca e os filtros no topo ajudam a achar uma turma específica sem rolar a lista inteira. O botão de ver turma leva direto ao ciclo completo daquela turma.*
+
+### Figura 4: matrículas consolidadas
+
+![Tela de matrículas do Besouro SIS, com filtros por projeto e turma e lista de alunos de exemplo](matriculas.png)
+
+*A tela de matrículas junta os alunos de todos os projetos numa visão só, com filtro por projeto, turma e classificação. Os cartões no topo resumem alunos, matrículas, projetos e turmas. Também é daqui que a equipe importa uma planilha quando o dado já existe fora do sistema.*
+
+### Figura 5: pessoas e permissões no RH
+
+![Tela de gestão de pessoas do Besouro SIS, no módulo de RH, com lista de colaboradores de exemplo](pessoas.png)
+
+*No módulo de RH, a gestão de pessoas lista a equipe com status, setor e cargo. É a partir daqui que o RH convida uma pessoa nova e define o que ela pode ver. Repare que o menu muda inteiro: quem está no RH não se perde no meio das telas de aula.*
+
+> 💡 **Como ler a galeria:** as cinco telas contam a história do sistema.
+> A pessoa chega pela tela inicial, a coordenação enxerga pelo dashboard.
+> As turmas e as matrículas organizam o trabalho educacional.
+> E o RH cuida de quem tem acesso a cada parte dessa história.
+
+---
+
+<a id="area-educacional"></a>
 
 ## 🎓 Área educacional em detalhe
 
@@ -225,6 +306,8 @@ Isso traz segurança para a equipe e confiança para o financiador.
 
 ---
 
+<a id="area-empresarial"></a>
+
 ## 🏢 Área empresarial em detalhe
 
 Projeto social também tem contrato, cliente e conta para fechar.
@@ -245,6 +328,8 @@ Um projeto sabe de qual cliente e de qual contrato ele nasceu.
 Na hora do relatório, essa ligação faz toda a diferença.
 
 ---
+
+<a id="area-do-facilitador"></a>
 
 ## 🧑‍🏫 Área do facilitador em detalhe
 
@@ -272,6 +357,8 @@ Eu sou professora e sei o valor disso numa sala de verdade.
 
 ---
 
+<a id="area-de-rh"></a>
+
 ## 👥 Área de RH em detalhe
 
 A área de RH cuida das pessoas que fazem o sistema funcionar.
@@ -291,6 +378,8 @@ Editar uma pessoa acontece em janela própria, com os campos organizados.
 É essa área que garante que cada perfil só veja o que deve ver.
 
 ---
+
+<a id="paginas-publicas"></a>
 
 ## 🌐 Páginas públicas em detalhe
 
@@ -313,6 +402,8 @@ Por isso, simplicidade aqui não é detalhe, é requisito.
 
 ---
 
+<a id="tickets-manual-videoaulas"></a>
+
 ## 🎫 Tickets, manual e videoaulas
 
 Toda equipe tem pedido, dúvida e urgência no meio do caminho.
@@ -328,6 +419,8 @@ Eu fiz questão disso porque sistema bom é sistema que a equipe consegue usar.
 Não adianta a tela ser bonita se ninguém sabe onde clicar.
 
 ---
+
+<a id="fluxos"></a>
 
 ## 🔄 Fluxos passo a passo
 
@@ -412,6 +505,78 @@ O sistema lê a planilha e organiza os registros na tela.
 
 ---
 
+<a id="resultados-e-impacto"></a>
+
+## 🌟 Resultados e impacto
+
+Aqui eu preciso ser honesta com você, como seria numa entrevista.
+Eu não vou inventar percentual de economia nem número de alunos atendidos.
+Impacto de verdade, neste projeto, se mede pelo que deixou de ficar espalhado.
+Então eu descrevo o resultado do jeito que ele aparece no dia a dia da equipe.
+Se um dia a operação quiser medir com número, o sistema já guarda o dado para isso.
+
+### Três mundos registrados no mesmo lugar
+
+O resultado mais visível é o fim da informação picotada.
+O educacional, o empresarial e o de pessoas moram no mesmo sistema.
+A turma sabe de qual projeto nasceu, e o projeto sabe de qual cliente veio.
+O contrato que financia a turma não fica perdido numa pasta separada.
+E a pessoa da equipe que cuida da turma tem cargo, setor e permissão registrados.
+Quando alguém pergunta quem faz o quê, para quem e com qual turma, a resposta está ali.
+
+| Antes, no improviso | Com o Besouro SIS | Quem sente a diferença |
+| --- | --- | --- |
+| Inscrição num formulário solto | Inscrição por link público, caindo direto na turma | Aluno e equipe administrativa |
+| Presença numa planilha do facilitador | Frequência lançada na tela e vista pela coordenação | Facilitador e coordenação |
+| Pesquisa de satisfação esquecida numa pasta | Resposta virando painel dentro da área da turma | Coordenação |
+| Certificado montado na mão, um por um | Modelo configurado uma vez e gerado para a turma | Equipe administrativa e aluno |
+| Contrato e cliente em arquivo separado | Cliente, filial e contrato ligados ao projeto | Gestão empresarial |
+| Acesso combinado no boca a boca | Permissão por módulo e por página, cuidada pelo RH | RH e toda a equipe |
+| Relatório montado na correria, de memória | Relatório nascendo do dado lançado na operação | Coordenação e financiador |
+
+### Da inscrição ao certificado, sem redigitar
+
+O segundo resultado é o ciclo completo da turma dentro de um lugar só.
+A história começa na pré-inscrição e termina no resultado final.
+No caminho, a pesquisa de entrada mostra quem chegou.
+A frequência mostra quem permaneceu, aula a aula.
+A satisfação mostra como a experiência foi vivida.
+E a pesquisa de saída mostra como o aluno sai, comparado com como entrou.
+O certificado fecha esse ciclo com o nome que nasceu lá na inscrição.
+Ninguém precisa digitar o mesmo nome de novo a cada etapa.
+Menos redigitação significa menos erro de nome, de documento e de turma.
+E significa mais tempo da equipe para acompanhar gente, não arquivo.
+
+### Relatório para o financiador, com evidência
+
+O terceiro resultado aparece na hora de prestar contas.
+Quem financia um projeto social quer saber quem foi atendido e o que mudou.
+No Besouro SIS, essa resposta não depende da memória de ninguém.
+O perfil de quem entrou está na pesquisa de entrada.
+A permanência está na frequência lançada pelo facilitador.
+A avaliação do curso está na pesquisa de satisfação.
+A mudança percebida está na comparação entre entrada e saída.
+E a ligação com cliente e contrato está registrada no projeto.
+A coordenação abre as áreas da turma, confere cada leitura e exporta o que precisa.
+A auditoria ainda mostra quem acessou e quem alterou o quê.
+Isso transforma a prestação de contas num ato de conferência, não de caça ao arquivo.
+Para o financiador, é confiança. Para a equipe, é alívio no fim do projeto.
+
+### O impacto que não aparece em gráfico
+
+Tem um impacto mais silencioso, que eu faço questão de registrar.
+O aluno responde pelo celular, sem conta e sem senha para esquecer.
+O facilitador lança a frequência numa tela só dele, sem menu gigante.
+A pessoa nova da equipe entra e vê só o que o trabalho dela pede.
+E quem se perde tem manual, videoaula e tour guiado dentro do próprio sistema.
+Sistema que a equipe consegue usar sozinha é sistema que continua vivo.
+No fim, o Besouro SIS não substitui o cuidado humano com o aluno.
+Ele tira a burocracia do caminho para esse cuidado acontecer melhor.
+
+---
+
+<a id="stack"></a>
+
 ## 🛠️ Stack que eu usei
 
 Eu escolhi ferramentas conhecidas, estáveis e boas de manter.
@@ -470,6 +635,8 @@ Com 48 páginas, organização não é luxo, é sobrevivência.
 
 ---
 
+<a id="meu-papel"></a>
+
 ## 👩🏾‍💻 Meu papel no projeto
 
 Eu sou a Nathália Carvalho, desenvolvedora fullstack júnior.
@@ -513,6 +680,8 @@ Comparar como o aluno chegou e como ele saiu é prestar contas com verdade.
 | Equipe júnior cresce com processo | Entrega organizada, prioridade clara e revisão constante |
 
 ---
+
+<a id="como-testar"></a>
 
 ## 🧪 Como testar
 
@@ -569,6 +738,8 @@ npm run preview
 | `npm run lint` | Confere padrão e qualidade do código |
 
 ---
+
+<a id="observacoes"></a>
 
 ## 📝 Observações honestas
 
