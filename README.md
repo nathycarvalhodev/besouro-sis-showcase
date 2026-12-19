@@ -4,6 +4,9 @@
 
 ### Gestão educacional, empresarial e de pessoas em um só lugar
 
+![Print do sistema](print.png)
+
+
 <p>
   <img src="https://img.shields.io/badge/React-18-2563eb?style=for-the-badge&logo=react&logoColor=white" alt="React 18" />
   <img src="https://img.shields.io/badge/TypeScript-5-7c3aed?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 5" />
