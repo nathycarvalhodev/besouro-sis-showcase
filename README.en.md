@@ -25,7 +25,7 @@
 
 **[▶️ Try the demo](https://nathycarvalhodev.github.io/besouro-sis/)**
 
-*Made by Nathália Carvalho, fullstack developer and Biology teacher.*
+*Made by Nathália Carvalho, software engineer and fullstack developer and Biology teacher.*
 
 </div>
 
@@ -35,7 +35,7 @@
 
 ## 📖 How to read this manual
 
-I wrote this README as a real manual, not as a quick showcase.
+I wrote this README as a real manual, not as a quick page.
 If you are short on time, read only the first part and click the demo.
 If you want to understand the whole system, follow the order of the sections.
 I explain what it is, who it is for, what problem it solves and how each area works.
@@ -641,7 +641,7 @@ With 48 pages, organization is not a luxury, it is survival.
 
 ## 👩🏾‍💻 My role in the project
 
-I am Nathália Carvalho, a junior fullstack developer.
+I am Nathália Carvalho, a software engineer and junior fullstack developer.
 I am also a Biology teacher, and that changes the way I program.
 At Territorialize, from August 2025 to May 2026, I led the junior team.
 Our work was automation and artificial intelligence applied to the operation.

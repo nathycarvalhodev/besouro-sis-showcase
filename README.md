@@ -25,7 +25,7 @@
 
 **[▶️ Testar a demonstração](https://nathycarvalhodev.github.io/besouro-sis/)**
 
-*Feito por Nathália Carvalho, desenvolvedora fullstack e professora de Biologia.*
+*Feito por Nathália Carvalho, engenheira de software e desenvolvedora fullstack e professora de Biologia.*
 
 </div>
 
@@ -35,7 +35,7 @@
 
 ## 📖 Como ler este manual
 
-Eu escrevi este README como um manual de verdade, não como uma vitrine rápida.
+Eu escrevi este README como um manual de verdade, não como uma página rápida.
 Se você tem pouco tempo, leia só a primeira parte e clique na demonstração.
 Se você quer entender o sistema inteiro, siga a ordem das seções.
 Eu explico o que é, para quem é, qual problema resolve e como cada área funciona.
@@ -641,7 +641,7 @@ Com 48 páginas, organização não é luxo, é sobrevivência.
 
 ## 👩🏾‍💻 Meu papel no projeto
 
-Eu sou a Nathália Carvalho, desenvolvedora fullstack júnior.
+Eu sou a Nathália Carvalho, engenheira de software e desenvolvedora fullstack júnior.
 Também sou professora de Biologia, e isso muda o jeito que eu programo.
 Na Territorialize, de agosto de 2025 a maio de 2026, eu liderei a equipe júnior.
 Nosso trabalho era automação e inteligência artificial aplicadas à operação.
